@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b0b3a">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Number Ninja: Maths Arcade</title>
+<link rel="icon" href="avatar.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="avatar.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<header class="hud" id="hud">
+  <button class="brand" id="homeBtn" aria-label="Back to the lobby"><img src="avatar.jpg" alt="" width="40" height="40"><span>Number<b>Ninja</b></span></button>
+  <div class="hud-stats">
+    <div class="stat week" title="This week's coins">
+      <div class="stat-top"><span class="ico">🪙</span><span class="lbl">This week</span><b id="hudWeek">0 / 500</b></div>
+      <div class="bar"><i id="hudBar"></i></div>
+      <div class="sub" id="hudWeekGbp">£0.00 / £5.00</div>
+    </div>
+    <div class="stat"><span class="ico">💷</span><span class="lbl">Unpaid</span><b id="hudUnpaid">£0.00</b></div>
+    <div class="stat"><span class="ico">🔥</span><span class="lbl">Streak</span><b id="hudStreak">0</b></div>
+    <div class="stat"><span class="ico">👑</span><span class="lbl">Crowns</span><b id="hudCrowns">0</b></div>
+  </div>
+  <div class="hud-btns">
+    <button class="icon-btn" id="bankBtn" aria-label="Bank coins">🏦<span class="pill" id="bankPill" hidden>0</span></button>
+    <button class="icon-btn" id="muteBtn" aria-label="Sound on or off">🔊</button>
+    <button class="icon-btn" id="settingsBtn" aria-label="Settings">⚙️</button>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-x" id="modalX" aria-label="Close">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div id="confetti" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="foot">Number Ninja: a fan-made maths practice arcade. Not affiliated with or endorsed by Epic Games. No ads, no chat, no tracking, no real money in the game.</footer>
+<script src="app.js"></script>
+</body>
+</html>
