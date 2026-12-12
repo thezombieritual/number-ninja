@@ -1,0 +1,35 @@
+{
+ "app": "number-ninja",
+ "generated": "2026-12-12T09:09+00:00",
+ "week_starting": "2026-12-07",
+ "week_coins_earned": 0,
+ "weekly_coin_cap": 500,
+ "coins_per_gbp": 100,
+ "current_unpaid_coins": 0,
+ "skills": {
+  "subitising": {
+   "level": 1
+  },
+  "bonds_10": {
+   "level": 1
+  },
+  "bonds_20": {
+   "level": 1
+  },
+  "bonds_100": {
+   "level": 1
+  },
+  "bridging_10": {
+   "level": 1
+  },
+  "doubles_near_doubles": {
+   "level": 1
+  },
+  "times_tables": {
+   "level": 1
+  }
+ },
+ "tricky_facts": [],
+ "fast_facts": [],
+ "synced_session_ids": []
+}
